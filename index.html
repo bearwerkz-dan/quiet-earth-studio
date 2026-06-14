@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Quiet Earth Studio — Nature soundscape recordings, photography, and immersive wellness experiences from rainforests, mountains, and coastlines." />
+  <meta name="theme-color" content="#1C1C1A" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Quiet Earth Studio" />
+  <meta property="og:description" content="Explore nature. Restore the mind." />
+  <meta property="og:type" content="website" />
+
+  <title>Quiet Earth Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Preconnect for Google Fonts (already in CSS @import, but speeds load) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════ -->
+  <nav aria-label="Main navigation">
+    <a href="#hero" class="nav-logo">Quiet Earth Studio</a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#states">Listen</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#places">Places</a></li>
+      <li><a href="#library">Archive</a></li>
+    </ul>
+
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ════════════════════════════════════════ -->
+  <section id="hero" aria-label="Hero">
+
+    <div class="hero-bg" role="img" aria-label="Aerial view of dense rainforest canopy"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Soundscapes &amp; Photography</p>
+
+      <h1 class="hero-headline">
+        Explore nature.<br>
+        <em>Restore the mind.</em>
+      </h1>
+
+      <p class="hero-sub">
+        Field recordings from rainforests, mountains, and coastlines —
+        composed for stillness, focus, and deep rest.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#states" class="btn-primary">Enter Experience</a>
+        <!-- REPLACE href with your real Spotify profile URL -->
+        <a href="https://open.spotify.com/YOUR-PROFILE" target="_blank" rel="noopener" class="btn-secondary">Listen on Spotify</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SECTION 1 — STATES OF BEING
+  ════════════════════════════════════════ -->
+  <section id="states" aria-label="States of Being">
+    <div class="section-inner">
+
+      <div class="states-header">
+        <div class="fade-up">
+          <p class="section-label">States of Being</p>
+          <h2 class="section-title">How do you need<br>to feel right now?</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="fade-up" data-delay="120">
+          <p class="section-body">
+            Each recording is curated not by genre, but by what it does to the body.
+            Choose a state, close your eyes, and let the landscape arrive.
+          </p>
+        </div>
+      </div>
+
+      <div class="states-grid">
+
+        <!-- CALM -->
+        <a href="https://open.spotify.com/YOUR-CALM-PLAYLIST" target="_blank" rel="noopener"
+           class="state-card fade-up" data-delay="0" aria-label="Calm — Listen on Spotify">
+          <div class="state-card-img" style="background-image: url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=900&q=75');"></div>
+          <div class="state-card-overlay"></div>
+          <div class="state-card-content">
+            <p class="state-number">01</p>
+            <h3 class="state-name">Calm</h3>
+            <p class="state-desc">Rain / Forest / Wind</p>
+            <div class="state-links">
+              <span class="state-link">Spotify</span>
+              <span class="state-link">SoundCloud</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- FOCUS -->
+        <a href="https://open.spotify.com/YOUR-FOCUS-PLAYLIST" target="_blank" rel="noopener"
+           class="state-card fade-up" data-delay="120" aria-label="Focus — Listen on Spotify">
+          <div class="state-card-img" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=75');"></div>
+          <div class="state-card-overlay"></div>
+          <div class="state-card-content">
+            <p class="state-number">02</p>
+            <h3 class="state-name">Focus</h3>
+            <p class="state-desc">Streams / Birds / Soft Ambience</p>
+            <div class="state-links">
+              <span class="state-link">Spotify</span>
+              <span class="state-link">YouTube</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- RESTORE -->
+        <a href="https://open.spotify.com/YOUR-RESTORE-PLAYLIST" target="_blank" rel="noopener"
+           class="state-card fade-up" data-delay="240" aria-label="Restore — Listen on Spotify">
+          <div class="state-card-img" style="background-image: url('https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=900&q=75');"></div>
+          <div class="state-card-overlay"></div>
+          <div class="state-card-content">
+            <p class="state-number">03</p>
+            <h3 class="state-name">Restore</h3>
+            <p class="state-desc">Ocean / Night / Rainfall</p>
+            <div class="state-links">
+              <span class="state-link">Spotify</span>
+              <span class="state-link">SoundCloud</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SECTION 2 — FEATURED JOURNEY
+  ════════════════════════════════════════ -->
+  <section id="journey" aria-label="Featured Journey">
+    <div class="section-inner">
+      <div class="journey-grid">
+
+        <!-- Text side -->
+        <div>
+          <div class="fade-up">
+            <p class="section-label">Featured Journey</p>
+            <div class="divider"></div>
+          </div>
+
+          <div class="journey-meta fade-up" data-delay="100">
+            <p class="journey-duration">48 min · Field Recording</p>
+            <h2 class="journey-title">
+              Rainforest After Rain —<br>
+              <em>Malaysia</em>
+            </h2>
+          </div>
+
+          <p class="journey-body fade-up" data-delay="180">
+            Recorded at dusk, after an afternoon monsoon. The forest floor still steams.
+            Frogs call across flooded roots. A single drip from a high canopy leaf
+            marks every eight seconds, like a clock that knows no urgency.
+            <br><br>
+            This recording was made in a primary rainforest reserve in Peninsular Malaysia —
+            one of the oldest and most biodiverse ecosystems on Earth.
+          </p>
+
+          <div class="journey-ctas fade-up" data-delay="260">
+            <!-- REPLACE hrefs with real links -->
+            <a href="https://open.spotify.com/YOUR-JOURNEY-TRACK" target="_blank" rel="noopener" class="btn-outline">Play on Spotify</a>
+            <a href="https://soundcloud.com/YOUR-JOURNEY-TRACK" target="_blank" rel="noopener" class="btn-outline">SoundCloud</a>
+            <a href="https://www.youtube.com/YOUR-JOURNEY-VIDEO" target="_blank" rel="noopener" class="btn-outline">YouTube</a>
+          </div>
+        </div>
+
+        <!-- Images side -->
+        <div class="journey-images fade-up" data-delay="80">
+          <!-- REPLACE these src URLs with your own photography -->
+          <div class="journey-img journey-img--large">
+            <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=900&q=75"
+                 alt="Dense rainforest canopy in Malaysia after monsoon rain" loading="lazy" />
+          </div>
+          <div class="journey-img journey-img--small">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&q=75"
+                 alt="Forest floor detail with moss and fern" loading="lazy" />
+          </div>
+          <div class="journey-img journey-img--small">
+            <img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?w=600&q=75"
+                 alt="Rain drops on tropical leaf surface" loading="lazy" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SECTION 3 — EXPLORE PLACES
+  ════════════════════════════════════════ -->
+  <section id="places" aria-label="Explore Places">
+    <div class="section-inner">
+
+      <div class="places-header">
+        <div class="fade-up">
+          <p class="section-label">Explore Places</p>
+          <h2 class="section-title">Where the<br>recordings live</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="fade-up" data-delay="120">
+          <p class="section-body">
+            Every sound belongs to a place. Every place has a frequency.
+            These are the landscapes that have shaped this archive.
+          </p>
+        </div>
+      </div>
+
+      <div class="places-grid">
+
+        <!-- Malaysia Rainforest -->
+        <!-- REPLACE href with your external content link (Adobe Portfolio / YouTube / etc.) -->
+        <a href="#" class="place-card fade-up" data-delay="0" aria-label="Malaysia Rainforest">
+          <div class="place-card-img"
+               style="background-image: url('https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=800&q=70');"></div>
+          <div class="place-card-overlay"></div>
+          <div class="place-card-content">
+            <p class="place-region">Southeast Asia</p>
+            <h3 class="place-name">Malaysia<br>Rainforest</h3>
+            <div class="place-arrow" aria-hidden="true"></div>
+          </div>
+        </a>
+
+        <!-- Japan Mountains -->
+        <a href="#" class="place-card fade-up" data-delay="100" aria-label="Japan Mountains">
+          <div class="place-card-img"
+               style="background-image: url('https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800&q=70');"></div>
+          <div class="place-card-overlay"></div>
+          <div class="place-card-content">
+            <p class="place-region">East Asia</p>
+            <h3 class="place-name">Japan<br>Mountains</h3>
+            <div class="place-arrow" aria-hidden="true"></div>
+          </div>
+        </a>
+
+        <!-- Ocean Coastlines -->
+        <a href="#" class="place-card fade-up" data-delay="200" aria-label="Ocean Coastlines">
+          <div class="place-card-img"
+               style="background-image: url('https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=800&q=70');"></div>
+          <div class="place-card-overlay"></div>
+          <div class="place-card-content">
+            <p class="place-region">Pacific &amp; Indian Ocean</p>
+            <h3 class="place-name">Ocean<br>Coastlines</h3>
+            <div class="place-arrow" aria-hidden="true"></div>
+          </div>
+        </a>
+
+        <!-- Urban Nature -->
+        <a href="#" class="place-card fade-up" data-delay="300" aria-label="Urban Nature Moments">
+          <div class="place-card-img"
+               style="background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=70');"></div>
+          <div class="place-card-overlay"></div>
+          <div class="place-card-content">
+            <p class="place-region">Cities &amp; In-Between</p>
+            <h3 class="place-name">Urban Nature<br>Moments</h3>
+            <div class="place-arrow" aria-hidden="true"></div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SECTION 4 — WHY THIS EXISTS
+  ════════════════════════════════════════ -->
+  <section id="why" aria-label="Why This Exists">
+    <div class="section-inner">
+      <div class="why-inner">
+
+        <div class="fade-up">
+          <p class="section-label">Why This Exists</p>
+          <div class="divider"></div>
+          <p class="section-body">
+            We are the first generation to live almost entirely indoors.
+            Research in psychoacoustics and environmental psychology is
+            confirming what the body already knows.
+          </p>
+        </div>
+
+        <div>
+          <p class="why-body fade-up" data-delay="100">
+            "Natural soundscapes lower cortisol, slow the breath,
+            and shift the nervous system from threat-detection
+            into rest — within minutes of listening."
+          </p>
+
+          <div class="why-details">
+            <div class="fade-up" data-delay="150">
+              <p class="why-detail-label">Stress Reduction</p>
+              <p class="why-detail-text">
+                Nature audio measurably reduces cortisol levels and activates
+                the parasympathetic nervous system. No apps, no subscriptions required.
+              </p>
+            </div>
+            <div class="fade-up" data-delay="220">
+              <p class="why-detail-label">Nature Reconnection</p>
+              <p class="why-detail-text">
+                These recordings are not ambient wallpaper. They are specific places,
+                real moments, and the living evidence that wildness still exists.
+              </p>
+            </div>
+            <div class="fade-up" data-delay="290">
+              <p class="why-detail-label">Mindful Listening</p>
+              <p class="why-detail-text">
+                Listening attentively to a natural soundscape is itself a form of
+                meditation. No guidance needed. Just attention, and the sound of earth.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       SECTION 5 — SOUND LIBRARY LINKS
+  ════════════════════════════════════════ -->
+  <section id="library" aria-label="Sound Library">
+    <div class="section-inner">
+      <div class="library-inner">
+
+        <div class="fade-up">
+          <p class="section-label">Sound Library</p>
+          <h2 class="section-title">The full<br>archive</h2>
+          <div class="divider"></div>
+          <p class="library-note">
+            All recordings are available freely across platforms.
+            No account required to listen. Some tracks are available
+            for download on SoundCloud for offline use.
+          </p>
+        </div>
+
+        <div class="fade-up" data-delay="150">
+          <nav class="library-links" aria-label="Streaming platforms">
+
+            <div class="library-link-item">
+              <!-- REPLACE href -->
+              <a href="https://open.spotify.com/YOUR-PROFILE" target="_blank" rel="noopener"
+                 aria-label="Listen on Spotify">
+                <span>
+                  <p class="lib-platform">Spotify</p>
+                  <p class="lib-meta">Playlists · Albums</p>
+                </span>
+                <span class="lib-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div class="library-link-item">
+              <!-- REPLACE href -->
+              <a href="https://soundcloud.com/YOUR-PROFILE" target="_blank" rel="noopener"
+                 aria-label="Listen on SoundCloud">
+                <span>
+                  <p class="lib-platform">SoundCloud</p>
+                  <p class="lib-meta">Free Downloads · Singles</p>
+                </span>
+                <span class="lib-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div class="library-link-item">
+              <!-- REPLACE href -->
+              <a href="https://www.youtube.com/YOUR-CHANNEL" target="_blank" rel="noopener"
+                 aria-label="Watch on YouTube">
+                <span>
+                  <p class="lib-platform">YouTube</p>
+                  <p class="lib-meta">Long-form · Visual Recordings</p>
+                </span>
+                <span class="lib-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div class="library-link-item">
+              <!-- REPLACE href -->
+              <a href="https://YOUR-NAME.myportfolio.com" target="_blank" rel="noopener"
+                 aria-label="View photography on Adobe Portfolio">
+                <span>
+                  <p class="lib-platform">Photography</p>
+                  <p class="lib-meta">Adobe Portfolio · Full Gallery</p>
+                </span>
+                <span class="lib-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+
+          </nav>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+
+      <div>
+        <p class="footer-brand-name">Quiet Earth Studio</p>
+        <p class="footer-tagline">Explore nature. Restore the mind.</p>
+        <!-- REPLACE with your real email -->
+        <a href="mailto:hello@quietearth.studio" class="footer-email">hello@quietearth.studio</a>
+      </div>
+
+      <div>
+        <p class="footer-col-label">Listen</p>
+        <ul class="footer-links">
+          <!-- REPLACE hrefs -->
+          <li><a href="https://open.spotify.com/YOUR-PROFILE" target="_blank" rel="noopener">Spotify</a></li>
+          <li><a href="https://soundcloud.com/YOUR-PROFILE" target="_blank" rel="noopener">SoundCloud</a></li>
+          <li><a href="https://www.youtube.com/YOUR-CHANNEL" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://YOUR-NAME.myportfolio.com" target="_blank" rel="noopener">Photography</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer-col-label">Follow</p>
+        <ul class="footer-links">
+          <!-- REPLACE hrefs -->
+          <li><a href="https://instagram.com/YOUR-HANDLE" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://twitter.com/YOUR-HANDLE" target="_blank" rel="noopener">Twitter / X</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Newsletter</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© <span id="footer-year"></span> Quiet Earth Studio. All rights reserved.</p>
+      <p class="footer-copy">Made with attention, from the field.</p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
